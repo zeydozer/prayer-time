@@ -1,0 +1,21 @@
+Copyright (c) 2026 Zeyd Özer. Tüm hakları saklıdır.
+
+Bu depodaki kaynak kod, görseller ve diğer dosyalar yalnızca incelenmek üzere
+erişilebilir durumdadır. Açık kaynak değildir; sahibinin yazılı izni olmadan
+kopyalanamaz, değiştirilemez, dağıtılamaz, yeniden yayımlanamaz veya başka bir
+uygulamada kullanılamaz.
+
+Uygulamanın derlenmiş sürümü (namaz-vakti-setup.exe) kişisel kullanım için
+ücretsiz olarak kurulabilir ve kullanılabilir.
+
+renderer/brand, renderer/fonts ve renderer/icons klasörlerindeki üçüncü taraf
+dosyalar kendi lisans dosyalarına tabidir.
+
+---
+
+Copyright (c) 2026 Zeyd Özer. All rights reserved.
+
+This repository is source-available for viewing only. It is not open source.
+No part of it may be copied, modified, distributed or reused without the
+owner's prior written permission. The compiled application may be installed
+and used free of charge for personal use.
